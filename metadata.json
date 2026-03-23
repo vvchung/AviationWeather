@@ -1,0 +1,7 @@
+{
+  "name": "航空氣象觀測 AI 助教",
+  "description": "為雲朵辨識與氣象研判設計的教學工具，提升飛行安全與精準氣象觀測能力。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
